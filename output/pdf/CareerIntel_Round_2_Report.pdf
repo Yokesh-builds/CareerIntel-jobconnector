@@ -1,0 +1,147 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 2324 >>
+stream
+0.96 0.97 1 rg 0 0 612 792 re f
+0.12 0.20 0.38 rg 0 740 612 52 re f
+BT /F2 17 Tf 42 759 Td (CAREERINTEL | ROUND 2) Tj ET
+BT /F1 11 Tf 42 710 Td (Intern project completion report) Tj ET
+0.17 0.30 0.58 rg 42 666 528 1 re f
+BT /F2 12 Tf 42 650 Td (Project goal) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 630 Td (Build a job connector that gathers publicly available openings from Greenhouse, Lever, and) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 618 Td (Ashby, standardizes the information, stores it in PostgreSQL, and keeps listings current.) Tj ET
+0.17 0.30 0.58 rg 42 588 528 1 re f
+BT /F2 12 Tf 42 572 Td (Work completed in the project) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 552 Td (? Configured 20 company boards: 5 Greenhouse, 8 Lever, and 7 Ashby.) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 534 Td (? Implemented collectors for all three public job sources. Lever postings are fetched in) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 522 Td (pages.) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 504 Td (? Maps each posting into a shared job record, including company, title, location, remote) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 492 Td (type, salary fields, description, team, and employment type when available.) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 474 Td (? Saves jobs in PostgreSQL and updates existing records on later syncs.) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 456 Td (? Marks jobs stale when they disappear from a board that was successfully refreshed.) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 438 Td (? Avoids repeated source records and preserves separate postings when job identity differs.) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 420 Td (? Website supports job search, filters, job detail pages, API access, and pagination.) Tj ET
+0.17 0.30 0.58 rg 42 390 528 1 re f
+BT /F2 12 Tf 42 374 Td (Collection flow) Tj ET
+0.12 0.20 0.38 rg BT /F2 8.7 Tf 48 354 Td (Public board -> source collector -> shared job record -> PostgreSQL -> website / API) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 336 Td (The sources expose current public postings only. The connector cannot retrieve private) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 324 Td (listings or jobs that a company does not publish through a supported public board.) Tj ET
+0.4 0.45 0.54 rg BT /F1 8 Tf 42 24 Td (CareerIntel Round 2 | Page 1 of 3) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 9 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 /F2 2 >> >> /Contents 3 0 R >>
+endobj
+5 0 obj
+<< /Length 3327 >>
+stream
+0.96 0.97 1 rg 0 0 612 792 re f
+0.12 0.20 0.38 rg 0 740 612 52 re f
+BT /F2 17 Tf 42 759 Td (ROUND 2 | IMPLEMENTATION) Tj ET
+0.17 0.30 0.58 rg 42 698 528 1 re f
+BT /F2 12 Tf 42 682 Td (Key project files) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 662 Td (company_boards.json - List of 20 configured company board IDs across the three ATS) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 650 Td (sources.) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 632 Td (collectors.py - Fetches board postings, cleans HTML descriptions, maps source fields,) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 620 Td (and calls the normalizer.) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 602 Td (normalizer_client.py - Sends job text to Mathan?s service and adapts its response to the) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 590 Td (project schema.) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 572 Td (database.py - Defines PostgreSQL storage, active-job search, duplicate support, and) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 560 Td (stale-job updates.) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 542 Td (main.py - Runs boards one by one, isolates errors, stores postings, and writes a sync) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 530 Td (report.) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 512 Td (app.py / templates - Serves the job website, search filters, pagination, job details,) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 500 Td (and sync/API endpoints.) Tj ET
+0.17 0.30 0.58 rg 42 470 528 1 re f
+BT /F2 12 Tf 42 454 Td (Normalization status) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 434 Td (The collector can retain and save public source fields if the normalizer is unavailable.) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 422 Td (Missing fields remain unknown instead of being invented, and the sync report records a) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 410 Td (normalization warning.) Tj ET
+0.91 0.94 0.99 rg 42 351 528 46 re f
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 392 Td (The latest sync report recorded 4,973 normalization warnings because MATHAN_NORMALIZER_URL) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 380 Td (was not configured. Job collection succeeded, but requirements and other normalized fields) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 368 Td (were not processed by Mathan?s service during that run.) Tj ET
+0.17 0.30 0.58 rg 42 338 528 1 re f
+BT /F2 12 Tf 42 322 Td (Data handling) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 302 Td (? Unknown salary, seniority, remote type, or location details should remain unknown when) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 290 Td (the source does not provide evidence.) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 272 Td (? Jobs that disappear from a successfully refreshed board are marked stale. Failed boards) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 260 Td (are not used to stale their existing records.) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 242 Td (? Potential duplicate openings are identified while preserving jobs that differ by location) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 230 Td (or team.) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 212 Td (The normalizer should be configured and its response checked before reporting structured) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 200 Td (requirements as completed.) Tj ET
+0.4 0.45 0.54 rg BT /F1 8 Tf 42 24 Td (CareerIntel Round 2 | Page 2 of 3) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 9 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 /F2 2 >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 2550 >>
+stream
+0.96 0.97 1 rg 0 0 612 792 re f
+0.12 0.20 0.38 rg 0 740 612 52 re f
+BT /F2 17 Tf 42 759 Td (ROUND 2 | RUN RESULTS) Tj ET
+0.17 0.30 0.58 rg 42 698 528 1 re f
+BT /F2 12 Tf 42 682 Td (Latest recorded 20-board sync) Tj ET
+0.12 0.20 0.38 rg BT /F2 9 Tf 48 662 Td (Boards attempted: 20     Boards returning jobs: 19     Boards with no jobs: 1) Tj ET
+0.12 0.20 0.38 rg BT /F2 9 Tf 48 644 Td (Jobs seen: 4,973     Inserted: 5     Updated: 4,968) Tj ET
+0.12 0.20 0.38 rg BT /F2 9 Tf 48 626 Td (Marked stale: 1     Board fetch failures: 0     Normalization warnings: 4,973) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 608 Td (Configured board split: Greenhouse 5, Lever 8, Ashby 7. All 20 boards in the latest report) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 596 Td (have a successful fetch status; 19 returned one or more jobs.) Tj ET
+0.17 0.30 0.58 rg 42 566 528 1 re f
+BT /F2 12 Tf 42 550 Td (Board with no jobs in this sync) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 530 Td (? Spotify) Tj ET
+0.17 0.30 0.58 rg 42 500 528 1 re f
+BT /F2 12 Tf 42 484 Td (Completion checklist) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 464 Td (? Completed: 20 boards are configured; latest report shows all 20 were attempted and no) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 452 Td (board fetch errors.) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 434 Td (? Completed: jobs were saved or updated in PostgreSQL; report totals are shown above.) Tj ET
+0.91 0.94 0.99 rg 42 387 528 34 re f
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 416 Td (? Next: set MATHAN_NORMALIZER_URL to Mathan?s reachable /v1/jobs/normalize endpoint, then) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 404 Td (rerun sync to structure requirements.) Tj ET
+0.91 0.94 0.99 rg 42 357 528 34 re f
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 386 Td (? Next: inspect several job records and the website, and include screenshots of the working) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 374 Td (pages in the submitted report if required.) Tj ET
+0.91 0.94 0.99 rg 42 327 528 34 re f
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 356 Td (? Next: confirm whether the empty board has no current public openings or needs a corrected) Tj ET
+0.20 0.24 0.31 rg BT /F1 8.7 Tf 48 344 Td (board ID.) Tj ET
+0.20 0.24 0.31 rg BT /F1 7.3 Tf 48 326 Td (Counts are from outputs/latest_sync_report.json in this project. Counts can change as companies) Tj ET
+0.20 0.24 0.31 rg BT /F1 7.3 Tf 48 314 Td (publish or close jobs. ?Boards returning jobs? is distinct from ?configured boards.?) Tj ET
+0.4 0.45 0.54 rg BT /F1 8 Tf 42 24 Td (CareerIntel Round 2 | Page 3 of 3) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 9 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 /F2 2 >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+endobj
+10 0 obj
+<< /Type /Catalog /Pages 9 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000002530 00000 n 
+0000002658 00000 n 
+0000006037 00000 n 
+0000006165 00000 n 
+0000008767 00000 n 
+0000008895 00000 n 
+0000008964 00000 n 
+trailer
+<< /Size 11 /Root 10 0 R >>
+startxref
+9014
+%%EOF

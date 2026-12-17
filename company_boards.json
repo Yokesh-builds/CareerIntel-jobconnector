@@ -1,0 +1,28 @@
+{
+  "greenhouse": [
+    {"company": "Stripe", "board": "stripe"},
+    {"company": "Anthropic", "board": "anthropic"},
+    {"company": "Airbnb", "board": "airbnb"},
+    {"company": "Datadog", "board": "datadog"},
+    {"company": "GitLab", "board": "gitlab"}
+  ],
+  "lever": [
+    {"company": "Spotify", "board": "spotify"},
+    {"company": "Zoox", "board": "zoox"},
+    {"company": "Lycia Therapeutics", "board": "LyciaTherapeutics"},
+    {"company": "Enveda", "board": "enveda"},
+    {"company": "Triveni Bio", "board": "trivenibio"},
+    {"company": "Crescent Biopharma", "board": "crescent-biopharma"},
+    {"company": "Osmind", "board": "Osmind"},
+    {"company": "Fate Therapeutics", "board": "fatetherapeutics"}
+  ],
+  "ashby": [
+    {"company": "Ramp", "board": "ramp"},
+    {"company": "OpenAI", "board": "openai"},
+    {"company": "Snowflake", "board": "snowflake"},
+    {"company": "Airwallex", "board": "airwallex"},
+    {"company": "Harvey", "board": "harvey"},
+    {"company": "Spear Bio", "board": "spearbio"},
+    {"company": "Plasmidsaurus", "board": "plasmidsaurus"}
+  ]
+}
